@@ -1,0 +1,17 @@
+<?php
+
+$livro = file_get_contents("https://raw.githubusercontent.com/jeffersonchaves/txtbooks/refs/heads/master/alice_pt_br.txt"); 
+
+$exclamacao = substr_count($livro, "!");
+$interrogacao = substr_count($livro, "?"); 
+
+echo "Quantidades de exclamações: " . $exclacao . "\n"; 
+echo "Quantidades de interrogações: " . $interrogacao . "\n"; 
+ 
+if ($exclamacao > $interrogacao){
+	echo "O livro é mais exclamativo!";
+ } elseif ($interrogacao > $exclamacao) {
+ 	echo "O livro é mais interrogativo!";
+ } else {
+ 	 echo "O livro possui a mesma quantidade!"; 
+ }
